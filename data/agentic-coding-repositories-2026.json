@@ -3,7 +3,7 @@
   "description": "Täglich aktualisierte, regelbasierte Stichprobe aktiver Open-Source-Repositories für und rund um Coding-Agenten und KI-Coding-Assistenten.",
   "source": "GitHub REST API",
   "source_url": "https://docs.github.com/en/rest/search/search#search-repositories",
-  "generated_at": "2026-11-21T05:20:02.186122Z",
+  "generated_at": "2026-11-22T05:20:02.155533Z",
   "methodology": {
     "queries": [
       "\"coding agent\" in:name,description stars:>=50 archived:false fork:false",
@@ -17,14 +17,14 @@
   },
   "summary": {
     "repositories": 40,
-    "total_stars": 2367319,
-    "median_stars": 38041,
+    "total_stars": 2371256,
+    "median_stars": 38066,
     "median_days_since_push": 0,
     "licensed_share": 1.0,
     "top_languages": [
       {
         "name": "TypeScript",
-        "repositories": 14
+        "repositories": 13
       },
       {
         "name": "Rust",
@@ -50,11 +50,11 @@
       },
       {
         "name": "Apache-2.0",
-        "repositories": 16
+        "repositories": 17
       },
       {
         "name": "NOASSERTION",
-        "repositories": 4
+        "repositories": 3
       },
       {
         "name": "AGPL-3.0",
@@ -68,15 +68,15 @@
       "full_name": "anomalyco/opencode",
       "url": "https://github.com/anomalyco/opencode",
       "description": "The open source coding agent.",
-      "stars": 228274,
-      "forks": 31000,
-      "open_issues": 4021,
+      "stars": 228451,
+      "forks": 31044,
+      "open_issues": 4052,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
       "created_at": "2025-04-30T20:08:00Z",
-      "updated_at": "2026-11-21T04:44:09Z",
-      "pushed_at": "2026-11-21T05:17:29Z",
+      "updated_at": "2026-11-22T05:19:51Z",
+      "pushed_at": "2026-11-22T05:11:45Z",
       "days_since_push": 0
     },
     {
@@ -84,15 +84,15 @@
       "full_name": "openai/codex",
       "url": "https://github.com/openai/codex",
       "description": "Lightweight coding agent that runs in your terminal",
-      "stars": 136010,
-      "forks": 21568,
-      "open_issues": 28164,
+      "stars": 136076,
+      "forks": 21583,
+      "open_issues": 28202,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
       "created_at": "2025-04-13T05:37:54Z",
-      "updated_at": "2026-11-21T05:18:41Z",
-      "pushed_at": "2026-11-21T04:36:11Z",
+      "updated_at": "2026-11-22T05:16:31Z",
+      "pushed_at": "2026-11-22T02:55:00Z",
       "days_since_push": 0
     },
     {
@@ -100,15 +100,15 @@
       "full_name": "earendil-works/pi",
       "url": "https://github.com/earendil-works/pi",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "stars": 123096,
-      "forks": 15873,
+      "stars": 123219,
+      "forks": 15894,
       "open_issues": 282,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
       "created_at": "2025-08-09T14:03:50Z",
-      "updated_at": "2026-11-21T05:07:14Z",
-      "pushed_at": "2026-11-21T00:06:42Z",
+      "updated_at": "2026-11-22T05:17:30Z",
+      "pushed_at": "2026-11-22T01:24:22Z",
       "days_since_push": 0
     },
     {
@@ -116,8 +116,8 @@
       "full_name": "JuliusBrussee/caveman",
       "url": "https://github.com/JuliusBrussee/caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "stars": 121816,
-      "forks": 7106,
+      "stars": 122011,
+      "forks": 7116,
       "open_issues": 109,
       "language": "Go",
       "license": "Apache-2.0",
@@ -134,41 +134,18 @@
         "tokens"
       ],
       "created_at": "2026-04-04T10:03:00Z",
-      "updated_at": "2026-11-21T05:17:21Z",
+      "updated_at": "2026-11-22T05:18:35Z",
       "pushed_at": "2026-11-20T07:32:16Z",
-      "days_since_push": 0
-    },
-    {
-      "name": "agent-skills",
-      "full_name": "addyosmani/agent-skills",
-      "url": "https://github.com/addyosmani/agent-skills",
-      "description": "Production-grade engineering skills for AI coding agents.",
-      "stars": 119427,
-      "forks": 12413,
-      "open_issues": 123,
-      "language": "JavaScript",
-      "license": "MIT",
-      "topics": [
-        "agent-skills",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "cursor",
-        "skills"
-      ],
-      "created_at": "2026-02-15T20:20:26Z",
-      "updated_at": "2026-11-21T05:18:54Z",
-      "pushed_at": "2026-11-18T20:06:38Z",
-      "days_since_push": 2
+      "days_since_push": 1
     },
     {
       "name": "taste-skill",
       "full_name": "Leonxlnx/taste-skill",
       "url": "https://github.com/Leonxlnx/taste-skill",
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-      "stars": 119412,
-      "forks": 7985,
-      "open_issues": 15,
+      "stars": 119801,
+      "forks": 8024,
+      "open_issues": 16,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -185,18 +162,41 @@
         "web-design"
       ],
       "created_at": "2026-02-19T21:44:05Z",
-      "updated_at": "2026-11-21T05:17:44Z",
-      "pushed_at": "2026-11-08T21:51:50Z",
-      "days_since_push": 12
+      "updated_at": "2026-11-22T05:18:10Z",
+      "pushed_at": "2026-11-22T02:47:59Z",
+      "days_since_push": 0
+    },
+    {
+      "name": "agent-skills",
+      "full_name": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "stars": 119620,
+      "forks": 12437,
+      "open_issues": 126,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "skills"
+      ],
+      "created_at": "2026-02-15T20:20:26Z",
+      "updated_at": "2026-11-22T05:08:40Z",
+      "pushed_at": "2026-11-18T20:06:38Z",
+      "days_since_push": 3
     },
     {
       "name": "impeccable",
       "full_name": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "stars": 114144,
-      "forks": 6788,
-      "open_issues": 67,
+      "stars": 114611,
+      "forks": 6822,
+      "open_issues": 73,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -207,8 +207,8 @@
         "slop"
       ],
       "created_at": "2025-11-16T01:52:04Z",
-      "updated_at": "2026-11-21T05:19:43Z",
-      "pushed_at": "2026-11-21T01:57:22Z",
+      "updated_at": "2026-11-22T05:17:44Z",
+      "pushed_at": "2026-11-22T05:13:15Z",
       "days_since_push": 0
     },
     {
@@ -216,9 +216,9 @@
       "full_name": "OpenMontageInc/OpenMontage",
       "url": "https://github.com/OpenMontageInc/OpenMontage",
       "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
-      "stars": 81980,
-      "forks": 11155,
-      "open_issues": 352,
+      "stars": 82179,
+      "forks": 11193,
+      "open_issues": 357,
       "language": "Python",
       "license": "AGPL-3.0",
       "topics": [
@@ -243,18 +243,18 @@
         "video-production"
       ],
       "created_at": "2026-03-29T15:23:22Z",
-      "updated_at": "2026-11-21T05:03:55Z",
+      "updated_at": "2026-11-22T05:16:40Z",
       "pushed_at": "2026-11-16T06:55:27Z",
-      "days_since_push": 4
+      "days_since_push": 5
     },
     {
       "name": "headroom",
       "full_name": "headroomlabs-ai/headroom",
       "url": "https://github.com/headroomlabs-ai/headroom",
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-      "stars": 80223,
-      "forks": 6277,
-      "open_issues": 320,
+      "stars": 80267,
+      "forks": 6285,
+      "open_issues": 325,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -280,8 +280,8 @@
         "typescript"
       ],
       "created_at": "2026-01-07T19:58:51Z",
-      "updated_at": "2026-11-21T05:04:55Z",
-      "pushed_at": "2026-11-20T15:35:42Z",
+      "updated_at": "2026-11-22T05:04:30Z",
+      "pushed_at": "2026-11-22T01:30:50Z",
       "days_since_push": 0
     },
     {
@@ -289,25 +289,25 @@
       "full_name": "cloudflare/security-audit-skill",
       "url": "https://github.com/cloudflare/security-audit-skill",
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "stars": 76367,
-      "forks": 5143,
-      "open_issues": 136,
+      "stars": 76758,
+      "forks": 5174,
+      "open_issues": 141,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [],
       "created_at": "2026-06-18T14:08:44Z",
-      "updated_at": "2026-11-21T05:17:58Z",
+      "updated_at": "2026-11-22T05:18:38Z",
       "pushed_at": "2026-09-14T19:29:02Z",
-      "days_since_push": 67
+      "days_since_push": 68
     },
     {
       "name": "OpenSpec",
       "full_name": "Fission-AI/OpenSpec",
       "url": "https://github.com/Fission-AI/OpenSpec",
       "description": "Spec-driven development (SDD) for AI coding assistants.",
-      "stars": 75364,
-      "forks": 5149,
-      "open_issues": 208,
+      "stars": 75431,
+      "forks": 5154,
+      "open_issues": 209,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -323,24 +323,24 @@
         "specification"
       ],
       "created_at": "2025-08-05T10:37:45Z",
-      "updated_at": "2026-11-21T04:27:44Z",
+      "updated_at": "2026-11-22T04:48:59Z",
       "pushed_at": "2026-11-20T20:46:04Z",
-      "days_since_push": 0
+      "days_since_push": 1
     },
     {
       "name": "cline",
       "full_name": "cline/cline",
       "url": "https://github.com/cline/cline",
       "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
-      "stars": 71796,
-      "forks": 7936,
-      "open_issues": 1808,
+      "stars": 71814,
+      "forks": 7944,
+      "open_issues": 1812,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [],
       "created_at": "2024-07-06T07:28:10Z",
-      "updated_at": "2026-11-21T05:19:42Z",
-      "pushed_at": "2026-11-21T05:19:13Z",
+      "updated_at": "2026-11-22T05:00:28Z",
+      "pushed_at": "2026-11-21T06:05:03Z",
       "days_since_push": 0
     },
     {
@@ -348,9 +348,9 @@
       "full_name": "openinterpreter/openinterpreter",
       "url": "https://github.com/openinterpreter/openinterpreter",
       "description": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
-      "stars": 68923,
-      "forks": 5939,
-      "open_issues": 38,
+      "stars": 68933,
+      "forks": 5944,
+      "open_issues": 41,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -363,8 +363,8 @@
         "rust"
       ],
       "created_at": "2023-07-14T07:10:44Z",
-      "updated_at": "2026-11-21T04:30:02Z",
-      "pushed_at": "2026-11-21T00:35:58Z",
+      "updated_at": "2026-11-22T04:47:15Z",
+      "pushed_at": "2026-11-22T04:56:59Z",
       "days_since_push": 0
     },
     {
@@ -372,8 +372,8 @@
       "full_name": "ayghri/i-have-adhd",
       "url": "https://github.com/ayghri/i-have-adhd",
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-      "stars": 61825,
-      "forks": 3629,
+      "stars": 61906,
+      "forks": 3631,
       "open_issues": 103,
       "language": "Python",
       "license": "MIT",
@@ -386,18 +386,18 @@
         "productivity"
       ],
       "created_at": "2026-05-13T20:42:06Z",
-      "updated_at": "2026-11-21T05:13:42Z",
+      "updated_at": "2026-11-22T05:11:39Z",
       "pushed_at": "2026-10-19T19:46:23Z",
-      "days_since_push": 32
+      "days_since_push": 33
     },
     {
       "name": "ai-agent-book",
       "full_name": "bojieli/ai-agent-book",
       "url": "https://github.com/bojieli/ai-agent-book",
       "description": "《深入理解 AI Agent：设计原理与工程实践》（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码",
-      "stars": 58944,
-      "forks": 6921,
-      "open_issues": 63,
+      "stars": 59015,
+      "forks": 6928,
+      "open_issues": 28,
       "language": "Python",
       "license": "Apache-2.0",
       "topics": [
@@ -416,18 +416,18 @@
         "reinforcement-learning"
       ],
       "created_at": "2025-09-09T02:41:44Z",
-      "updated_at": "2026-11-21T05:19:52Z",
-      "pushed_at": "2026-10-08T15:06:27Z",
-      "days_since_push": 43
+      "updated_at": "2026-11-22T04:44:06Z",
+      "pushed_at": "2026-11-22T05:19:43Z",
+      "days_since_push": 0
     },
     {
       "name": "chrome-devtools-mcp",
       "full_name": "ChromeDevTools/chrome-devtools-mcp",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
-      "stars": 58573,
-      "forks": 4888,
-      "open_issues": 138,
+      "stars": 58721,
+      "forks": 4905,
+      "open_issues": 139,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -441,8 +441,8 @@
         "puppeteer"
       ],
       "created_at": "2025-09-11T10:39:55Z",
-      "updated_at": "2026-11-21T05:01:27Z",
-      "pushed_at": "2026-11-20T22:52:36Z",
+      "updated_at": "2026-11-22T05:13:25Z",
+      "pushed_at": "2026-11-22T01:06:14Z",
       "days_since_push": 0
     },
     {
@@ -450,9 +450,9 @@
       "full_name": "herdrdev/herdr",
       "url": "https://github.com/herdrdev/herdr",
       "description": "the runtime your coding agents live on",
-      "stars": 52095,
-      "forks": 4217,
-      "open_issues": 530,
+      "stars": 52228,
+      "forks": 4228,
+      "open_issues": 532,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [
@@ -476,18 +476,18 @@
         "workspace-manager"
       ],
       "created_at": "2026-03-27T17:54:33Z",
-      "updated_at": "2026-11-21T05:02:15Z",
+      "updated_at": "2026-11-22T04:59:56Z",
       "pushed_at": "2026-11-19T22:15:19Z",
-      "days_since_push": 1
+      "days_since_push": 2
     },
     {
       "name": "Codewhale",
       "full_name": "codewhale-hq/Codewhale",
       "url": "https://github.com/codewhale-hq/Codewhale",
       "description": "An open-source coding agent for your terminal, written in Rust. It works with any model, can split one task across several agents, and every line of it is yours to read.",
-      "stars": 41192,
-      "forks": 3572,
-      "open_issues": 106,
+      "stars": 41196,
+      "forks": 3573,
+      "open_issues": 110,
       "language": "Rust",
       "license": "MIT",
       "topics": [
@@ -511,8 +511,40 @@
         "tui"
       ],
       "created_at": "2026-01-19T18:21:01Z",
-      "updated_at": "2026-11-21T03:18:46Z",
-      "pushed_at": "2026-11-21T05:19:29Z",
+      "updated_at": "2026-11-22T04:10:19Z",
+      "pushed_at": "2026-11-22T05:09:49Z",
+      "days_since_push": 0
+    },
+    {
+      "name": "oh-my-pi",
+      "full_name": "can1357/oh-my-pi",
+      "url": "https://github.com/can1357/oh-my-pi",
+      "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
+      "stars": 39614,
+      "forks": 4575,
+      "open_issues": 5130,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "ai-agent",
+        "ai-coding-agent",
+        "anthropic",
+        "bun",
+        "claude",
+        "cli",
+        "coding-assistant",
+        "llm",
+        "mcp",
+        "multi-provider",
+        "openai",
+        "rust",
+        "terminal",
+        "tui",
+        "typescript"
+      ],
+      "created_at": "2025-12-31T14:01:28Z",
+      "updated_at": "2026-11-22T05:18:25Z",
+      "pushed_at": "2026-11-22T03:54:17Z",
       "days_since_push": 0
     },
     {
@@ -520,9 +552,9 @@
       "full_name": "JCodesMore/ai-website-cloner-template",
       "url": "https://github.com/JCodesMore/ai-website-cloner-template",
       "description": "Clone any website with one command using AI coding agents",
-      "stars": 39567,
-      "forks": 5895,
-      "open_issues": 14,
+      "stars": 39598,
+      "forks": 5901,
+      "open_issues": 15,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -547,50 +579,18 @@
         "website-clone"
       ],
       "created_at": "2026-03-13T11:14:39Z",
-      "updated_at": "2026-11-21T03:45:45Z",
+      "updated_at": "2026-11-22T05:10:27Z",
       "pushed_at": "2026-11-10T05:35:56Z",
-      "days_since_push": 10
-    },
-    {
-      "name": "oh-my-pi",
-      "full_name": "can1357/oh-my-pi",
-      "url": "https://github.com/can1357/oh-my-pi",
-      "description": "⌥ Coding agent with the IDE wired in. Built by Stencil Labs.",
-      "stars": 39550,
-      "forks": 4560,
-      "open_issues": 5067,
-      "language": "TypeScript",
-      "license": "MIT",
-      "topics": [
-        "ai-agent",
-        "ai-coding-agent",
-        "anthropic",
-        "bun",
-        "claude",
-        "cli",
-        "coding-assistant",
-        "llm",
-        "mcp",
-        "multi-provider",
-        "openai",
-        "rust",
-        "terminal",
-        "tui",
-        "typescript"
-      ],
-      "created_at": "2025-12-31T14:01:28Z",
-      "updated_at": "2026-11-21T03:22:08Z",
-      "pushed_at": "2026-11-21T02:59:15Z",
-      "days_since_push": 0
+      "days_since_push": 11
     },
     {
       "name": "continue",
       "full_name": "continuedev/continue",
       "url": "https://github.com/continuedev/continue",
       "description": "open-source coding agent",
-      "stars": 36532,
-      "forks": 5578,
-      "open_issues": 859,
+      "stars": 36535,
+      "forks": 5582,
+      "open_issues": 861,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -601,18 +601,18 @@
         "open-source"
       ],
       "created_at": "2023-05-24T03:39:39Z",
-      "updated_at": "2026-11-21T00:04:37Z",
+      "updated_at": "2026-11-22T05:15:17Z",
       "pushed_at": "2026-11-20T21:04:37Z",
-      "days_since_push": 0
+      "days_since_push": 1
     },
     {
       "name": "context-mode",
       "full_name": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "stars": 34345,
-      "forks": 2359,
-      "open_issues": 19,
+      "stars": 34370,
+      "forks": 2363,
+      "open_issues": 20,
       "language": "JavaScript",
       "license": "NOASSERTION",
       "topics": [
@@ -638,8 +638,8 @@
         "zed-extension"
       ],
       "created_at": "2026-02-23T05:56:28Z",
-      "updated_at": "2026-11-21T04:38:36Z",
-      "pushed_at": "2026-11-21T03:25:53Z",
+      "updated_at": "2026-11-22T05:16:11Z",
+      "pushed_at": "2026-11-22T03:26:51Z",
       "days_since_push": 0
     },
     {
@@ -647,9 +647,9 @@
       "full_name": "TabbyML/tabby",
       "url": "https://github.com/TabbyML/tabby",
       "description": "Self-hosted AI coding assistant",
-      "stars": 33933,
+      "stars": 33929,
       "forks": 1797,
-      "open_issues": 351,
+      "open_issues": 352,
       "language": "Rust",
       "license": "NOASSERTION",
       "topics": [
@@ -664,18 +664,18 @@
         "llms"
       ],
       "created_at": "2023-03-16T09:18:01Z",
-      "updated_at": "2026-11-21T00:08:41Z",
+      "updated_at": "2026-11-21T23:48:48Z",
       "pushed_at": "2026-06-30T20:38:02Z",
-      "days_since_push": 143
+      "days_since_push": 144
     },
     {
       "name": "frontend-slides",
       "full_name": "zarazhangrui/frontend-slides",
       "url": "https://github.com/zarazhangrui/frontend-slides",
       "description": "Create beautiful slides on the web using a coding agent's frontend skills",
-      "stars": 32708,
-      "forks": 2492,
-      "open_issues": 72,
+      "stars": 32742,
+      "forks": 2494,
+      "open_issues": 71,
       "language": "JavaScript",
       "license": "MIT",
       "topics": [
@@ -691,18 +691,34 @@
         "vibe-coding"
       ],
       "created_at": "2026-01-28T00:42:34Z",
-      "updated_at": "2026-11-21T03:14:04Z",
+      "updated_at": "2026-11-22T05:17:05Z",
       "pushed_at": "2026-06-23T20:08:19Z",
-      "days_since_push": 150
+      "days_since_push": 151
+    },
+    {
+      "name": "video-use",
+      "full_name": "browser-use/video-use",
+      "url": "https://github.com/browser-use/video-use",
+      "description": "Edit videos with coding agents",
+      "stars": 31407,
+      "forks": 3639,
+      "open_issues": 169,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "created_at": "2026-04-12T01:34:42Z",
+      "updated_at": "2026-11-22T04:02:54Z",
+      "pushed_at": "2026-10-08T22:17:01Z",
+      "days_since_push": 44
     },
     {
       "name": "turborepo",
       "full_name": "vercel/turborepo",
       "url": "https://github.com/vercel/turborepo",
       "description": "The build system for coding agents.",
-      "stars": 31382,
-      "forks": 2502,
-      "open_issues": 42,
+      "stars": 31386,
+      "forks": 2503,
+      "open_issues": 43,
       "language": "Rust",
       "license": "MIT",
       "topics": [
@@ -713,34 +729,18 @@
         "typescript"
       ],
       "created_at": "2021-10-05T17:37:11Z",
-      "updated_at": "2026-11-20T21:24:05Z",
-      "pushed_at": "2026-11-21T04:16:49Z",
+      "updated_at": "2026-11-22T02:26:38Z",
+      "pushed_at": "2026-11-22T00:32:41Z",
       "days_since_push": 0
-    },
-    {
-      "name": "video-use",
-      "full_name": "browser-use/video-use",
-      "url": "https://github.com/browser-use/video-use",
-      "description": "Edit videos with coding agents",
-      "stars": 31370,
-      "forks": 3628,
-      "open_issues": 168,
-      "language": "Python",
-      "license": "MIT",
-      "topics": [],
-      "created_at": "2026-04-12T01:34:42Z",
-      "updated_at": "2026-11-21T04:54:34Z",
-      "pushed_at": "2026-10-08T22:17:01Z",
-      "days_since_push": 43
     },
     {
       "name": "qwen-code",
       "full_name": "QwenLM/qwen-code",
       "url": "https://github.com/QwenLM/qwen-code",
       "description": "An open-source AI coding agent that lives in your terminal.",
-      "stars": 30825,
-      "forks": 3565,
-      "open_issues": 2482,
+      "stars": 30851,
+      "forks": 3577,
+      "open_issues": 2511,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [
@@ -758,8 +758,8 @@
         "typescript"
       ],
       "created_at": "2025-06-26T01:37:46Z",
-      "updated_at": "2026-11-21T04:02:51Z",
-      "pushed_at": "2026-11-21T04:59:16Z",
+      "updated_at": "2026-11-22T04:44:22Z",
+      "pushed_at": "2026-11-22T05:09:06Z",
       "days_since_push": 0
     },
     {
@@ -767,7 +767,7 @@
       "full_name": "rohitg00/agentmemory",
       "url": "https://github.com/rohitg00/agentmemory",
       "description": "#1 Persistent memory for AI coding agents based on real-world benchmarks",
-      "stars": 30506,
+      "stars": 30524,
       "forks": 2717,
       "open_issues": 464,
       "language": "TypeScript",
@@ -791,18 +791,18 @@
         "pi"
       ],
       "created_at": "2026-02-25T07:32:52Z",
-      "updated_at": "2026-11-21T04:33:36Z",
+      "updated_at": "2026-11-22T04:44:41Z",
       "pushed_at": "2026-11-18T12:15:33Z",
-      "days_since_push": 2
+      "days_since_push": 3
     },
     {
       "name": "claude-skills",
       "full_name": "alirezarezvani/claude-skills",
       "url": "https://github.com/alirezarezvani/claude-skills",
       "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
-      "stars": 30204,
-      "forks": 4186,
-      "open_issues": 3,
+      "stars": 30257,
+      "forks": 4192,
+      "open_issues": 0,
       "language": "Python",
       "license": "MIT",
       "topics": [
@@ -828,8 +828,8 @@
         "prompt-engineering"
       ],
       "created_at": "2025-10-19T04:04:05Z",
-      "updated_at": "2026-11-21T03:23:49Z",
-      "pushed_at": "2026-11-21T05:08:27Z",
+      "updated_at": "2026-11-22T04:29:59Z",
+      "pushed_at": "2026-11-21T08:02:58Z",
       "days_since_push": 0
     },
     {
@@ -837,9 +837,9 @@
       "full_name": "ccch1mneyyy/dsh-Go",
       "url": "https://github.com/ccch1mneyyy/dsh-Go",
       "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
-      "stars": 29123,
-      "forks": 1392,
-      "open_issues": 800,
+      "stars": 29735,
+      "forks": 1420,
+      "open_issues": 838,
       "language": "Dart",
       "license": "AGPL-3.0",
       "topics": [
@@ -856,8 +856,8 @@
         "llm"
       ],
       "created_at": "2026-10-25T08:09:52Z",
-      "updated_at": "2026-11-21T05:16:33Z",
-      "pushed_at": "2026-11-20T19:29:41Z",
+      "updated_at": "2026-11-22T05:19:34Z",
+      "pushed_at": "2026-11-22T04:36:47Z",
       "days_since_push": 0
     },
     {
@@ -865,25 +865,25 @@
       "full_name": "google-labs-code/design.md",
       "url": "https://github.com/google-labs-code/design.md",
       "description": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.",
-      "stars": 28990,
-      "forks": 2324,
+      "stars": 29022,
+      "forks": 2334,
       "open_issues": 44,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "topics": [],
       "created_at": "2026-04-10T17:54:59Z",
-      "updated_at": "2026-11-21T03:49:31Z",
+      "updated_at": "2026-11-22T05:16:45Z",
       "pushed_at": "2026-11-18T02:55:33Z",
-      "days_since_push": 3
+      "days_since_push": 4
     },
     {
       "name": "beads",
       "full_name": "gastownhall/beads",
       "url": "https://github.com/gastownhall/beads",
       "description": "Beads - A memory upgrade for your coding agent",
-      "stars": 28879,
-      "forks": 1949,
-      "open_issues": 1781,
+      "stars": 28899,
+      "forks": 1950,
+      "open_issues": 1787,
       "language": "Go",
       "license": "MIT",
       "topics": [
@@ -892,8 +892,8 @@
         "coding"
       ],
       "created_at": "2025-10-12T03:09:46Z",
-      "updated_at": "2026-11-21T04:19:08Z",
-      "pushed_at": "2026-11-21T00:20:14Z",
+      "updated_at": "2026-11-22T03:56:36Z",
+      "pushed_at": "2026-11-22T00:03:07Z",
       "days_since_push": 0
     },
     {
@@ -901,9 +901,9 @@
       "full_name": "manaflow-ai/cmux",
       "url": "https://github.com/manaflow-ai/cmux",
       "description": "Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.",
-      "stars": 28842,
-      "forks": 2687,
-      "open_issues": 9288,
+      "stars": 28848,
+      "forks": 2688,
+      "open_issues": 9738,
       "language": "Swift",
       "license": "NOASSERTION",
       "topics": [
@@ -927,8 +927,8 @@
         "workspace-manager"
       ],
       "created_at": "2026-01-28T10:03:24Z",
-      "updated_at": "2026-11-21T04:43:47Z",
-      "pushed_at": "2026-11-21T05:19:52Z",
+      "updated_at": "2026-11-22T05:04:21Z",
+      "pushed_at": "2026-11-22T05:19:40Z",
       "days_since_push": 0
     },
     {
@@ -936,7 +936,7 @@
       "full_name": "BloopAI/vibe-kanban",
       "url": "https://github.com/BloopAI/vibe-kanban",
       "description": "Get 10X more out of Claude Code, Codex or any coding agent",
-      "stars": 28760,
+      "stars": 28775,
       "forks": 3069,
       "open_issues": 536,
       "language": "Rust",
@@ -949,18 +949,18 @@
         "task-manager"
       ],
       "created_at": "2025-06-14T19:10:21Z",
-      "updated_at": "2026-11-21T04:29:05Z",
+      "updated_at": "2026-11-22T04:20:35Z",
       "pushed_at": "2026-11-15T16:05:54Z",
-      "days_since_push": 5
+      "days_since_push": 6
     },
     {
       "name": "planning-with-files",
       "full_name": "OthmanAdi/planning-with-files",
       "url": "https://github.com/OthmanAdi/planning-with-files",
       "description": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.",
-      "stars": 28162,
-      "forks": 2321,
-      "open_issues": 9,
+      "stars": 28179,
+      "forks": 2323,
+      "open_issues": 16,
       "language": "Shell",
       "license": "MIT",
       "topics": [
@@ -986,8 +986,8 @@
         "session-recovery"
       ],
       "created_at": "2026-01-03T07:37:28Z",
-      "updated_at": "2026-11-21T04:58:05Z",
-      "pushed_at": "2026-11-20T20:07:31Z",
+      "updated_at": "2026-11-22T03:28:07Z",
+      "pushed_at": "2026-11-21T18:19:19Z",
       "days_since_push": 0
     },
     {
@@ -995,25 +995,25 @@
       "full_name": "openai/symphony",
       "url": "https://github.com/openai/symphony",
       "description": "Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents.",
-      "stars": 28111,
-      "forks": 2899,
+      "stars": 28122,
+      "forks": 2903,
       "open_issues": 0,
       "language": "Elixir",
       "license": "Apache-2.0",
       "topics": [],
       "created_at": "2026-02-26T21:54:00Z",
-      "updated_at": "2026-11-21T04:57:53Z",
+      "updated_at": "2026-11-22T01:08:37Z",
       "pushed_at": "2026-09-15T22:14:59Z",
-      "days_since_push": 66
+      "days_since_push": 67
     },
     {
       "name": "kilocode",
       "full_name": "Kilo-Org/kilocode",
       "url": "https://github.com/Kilo-Org/kilocode",
       "description": "Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open source coding agent.",
-      "stars": 28066,
-      "forks": 3383,
-      "open_issues": 953,
+      "stars": 28080,
+      "forks": 3384,
+      "open_issues": 948,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [
@@ -1031,8 +1031,8 @@
         "vscode-extension"
       ],
       "created_at": "2025-03-10T15:34:26Z",
-      "updated_at": "2026-11-21T05:11:45Z",
-      "pushed_at": "2026-11-21T04:57:13Z",
+      "updated_at": "2026-11-22T03:55:44Z",
+      "pushed_at": "2026-11-22T05:18:09Z",
       "days_since_push": 0
     },
     {
@@ -1041,76 +1041,60 @@
       "url": "https://github.com/xai-org/grok-build",
       "description": "SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.",
       "stars": 27822,
-      "forks": 5256,
+      "forks": 5260,
       "open_issues": 0,
       "language": "Rust",
       "license": "Apache-2.0",
       "topics": [],
       "created_at": "2026-07-14T20:04:23Z",
-      "updated_at": "2026-11-21T05:02:42Z",
+      "updated_at": "2026-11-22T04:45:11Z",
       "pushed_at": "2026-09-29T16:57:13Z",
-      "days_since_push": 52
+      "days_since_push": 53
     },
     {
       "name": "agents.md",
       "full_name": "agentsmd/agents.md",
       "url": "https://github.com/agentsmd/agents.md",
       "description": "AGENTS.md — a simple, open format for guiding coding agents",
-      "stars": 25626,
-      "forks": 1980,
+      "stars": 25644,
+      "forks": 1985,
       "open_issues": 190,
       "language": "TypeScript",
       "license": "MIT",
       "topics": [],
       "created_at": "2025-08-19T17:22:54Z",
-      "updated_at": "2026-11-21T05:04:48Z",
+      "updated_at": "2026-11-22T02:53:43Z",
       "pushed_at": "2026-09-10T18:46:16Z",
-      "days_since_push": 71
+      "days_since_push": 72
     },
     {
-      "name": "paseo",
-      "full_name": "getpaseo/paseo",
-      "url": "https://github.com/getpaseo/paseo",
-      "description": "Orchestrate multiple coding agents from desktop and mobile",
-      "stars": 24555,
-      "forks": 3064,
-      "open_issues": 2109,
-      "language": "TypeScript",
-      "license": "NOASSERTION",
-      "topics": [
-        "ade",
-        "agents",
-        "android",
-        "claude-code",
-        "codex",
-        "copilot",
-        "developer-tools",
-        "hermes",
-        "ios",
-        "linux",
-        "mobile",
-        "opencode",
-        "orchestration",
-        "pi",
-        "windows"
-      ],
-      "created_at": "2025-10-13T12:27:02Z",
-      "updated_at": "2026-11-21T05:01:05Z",
-      "pushed_at": "2026-11-21T05:16:22Z",
-      "days_since_push": 0
+      "name": "modern-web-guidance",
+      "full_name": "GoogleChrome/modern-web-guidance",
+      "url": "https://github.com/GoogleChrome/modern-web-guidance",
+      "description": "Keep your coding agent up to date with the latest web best practices",
+      "stars": 24680,
+      "forks": 1030,
+      "open_issues": 1,
+      "language": null,
+      "license": "Apache-2.0",
+      "topics": [],
+      "created_at": "2026-03-23T17:49:14Z",
+      "updated_at": "2026-11-22T05:16:08Z",
+      "pushed_at": "2026-11-17T18:41:16Z",
+      "days_since_push": 4
     }
   ],
   "trend": {
-    "compared_to": "2026-11-20T05:20:01.820693Z",
+    "compared_to": "2026-11-21T05:20:02.186122Z",
     "repositories_delta": 0,
-    "total_stars_delta": -101253,
-    "median_stars_delta": -1469,
+    "total_stars_delta": 3937,
+    "median_stars_delta": 25,
     "licensed_share_delta": 0.0,
     "new_repositories": [
-      "getpaseo/paseo"
+      "GoogleChrome/modern-web-guidance"
     ],
     "departed_repositories": [
-      "stablyai/orca"
+      "getpaseo/paseo"
     ]
   },
   "history": [
@@ -2607,6 +2591,19 @@
       "leading_language": {
         "name": "TypeScript",
         "repositories": 14
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "generated_at": "2026-11-22T05:20:02.155533Z",
+      "repositories": 40,
+      "total_stars": 2371256,
+      "median_stars": 38066,
+      "median_days_since_push": 0,
+      "licensed_share": 1.0,
+      "leading_language": {
+        "name": "TypeScript",
+        "repositories": 13
       }
     }
   ]
